@@ -1,0 +1,10 @@
+# Expected OpenAPI 3.0 output for fastapi_sample.py
+# This is a reference fixture for comparison tests.
+openapi: "3.0.3"
+info:
+  title: "Test API"
+  version: "0.1.0"
+  description: "Auto-generated API documentation"
+paths: {}
+components:
+  schemas: {}

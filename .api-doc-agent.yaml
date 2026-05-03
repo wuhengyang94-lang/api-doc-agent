@@ -1,0 +1,34 @@
+# api-doc-agent default configuration
+# Copy and customize this file in your project root.
+
+project:
+  name: "My API"
+  version: "0.1.0"
+  description: ""
+  base_url: "http://localhost:8000"
+
+source:
+  paths:
+    - "./src"
+  exclude:
+    - "**/test_*"
+    - "**/__pycache__/**"
+    - "**/alembic/**"
+    - "**/migrations/**"
+  framework: "auto"  # auto | flask | fastapi
+
+output:
+  openapi_path: "./docs/openapi.yaml"
+  markdown_path: "./docs/api.md"
+  include_examples: true
+  include_error_responses: true
+
+claude:
+  model: "claude-sonnet-4-20250514"
+  max_tokens: 4096
+  temperature: 0.1
+  cache_responses: true
+
+diff:
+  fail_on_breaking: false
+  output_format: "markdown"
